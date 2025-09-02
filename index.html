@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Consumindo API .NET</title>
+  </head>
+  <body>
+    <h1>Lista de Produtos</h1>
+    <button onclick="carregarProdutos()">Carregar Produtos</button>
+    <ul id="lista-produtos"></ul>
+
+    <script>
+      async function carregarProdutos() {
+        const response = await fetch("http://localhost:5100/api/Produto");
+        const produtos = await response.json();
+
+        const lista = document.getElementById("lista-produtos");
+        lista.innerHTML = "";
+
+        produtos.forEach((p) => {
+          const li = document.createElement("li");
+          li.textContent = `${p.id} - ${p.nome} - R$ ${p.preco}`;
+          lista.appendChild(li);
+        });
+      }
+    </script>
+  </body>
+</html>

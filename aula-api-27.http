@@ -1,0 +1,6 @@
+@aula_api_27_HostAddress = http://localhost:5100
+
+GET {{aula_api_27_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
