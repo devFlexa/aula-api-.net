@@ -30,3 +30,4 @@ C:\Users\thiag\OneDrive\Documents\aula-api-27\obj\Debug\net8.0\refint\aula-api-2
 C:\Users\thiag\OneDrive\Documents\aula-api-27\obj\Debug\net8.0\aula-api-27.pdb
 C:\Users\thiag\OneDrive\Documents\aula-api-27\obj\Debug\net8.0\aula-api-27.genruntimeconfig.cache
 C:\Users\thiag\OneDrive\Documents\aula-api-27\obj\Debug\net8.0\ref\aula-api-27.dll
+C:\Users\thiag\OneDrive\Documents\aula-api-27\obj\Debug\net8.0\aula-api-27.sourcelink.json

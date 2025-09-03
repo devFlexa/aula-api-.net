@@ -19,7 +19,7 @@ namespace aula_api_27.Controllers
         };
 
         // GET api/produtos
-        [HttpGet]
+        [HttpGet("ObterTodosOsProdutos")]
         public ActionResult<IEnumerable<Produto>> GetTodos()
         {
             return Ok(produtos);
